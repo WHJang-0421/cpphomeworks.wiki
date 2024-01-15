@@ -1,7 +1,7 @@
 ```
 Author: WHJang-0421
-Branch: example-task
-Commit: 63d0a0f0a638e60d25cf5183db32c47bc2c6e12b
+Branch: homework_1
+Commit: 8d46d626fbf49be6a1aeef8669d559967faf1c5c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
