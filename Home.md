@@ -1,7 +1,7 @@
 ```
 Author: WHJang-0421
-Branch: homework_2
-Commit: 61b0f85381da1cf8bf10ec93c6a57fe9a1ad7fee
+Branch: homework_3
+Commit: 88799ae0b940fa5f7c1df33471b62d25c840927a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,5 +13,8 @@ Commit: 61b0f85381da1cf8bf10ec93c6a57fe9a1ad7fee
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
+| Homework 3 | Guessing game | Build binary | ✅ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
